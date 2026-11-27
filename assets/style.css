@@ -1,0 +1,71 @@
+:root{
+  --bg:#f6f4ee; --surface:#ffffff; --ink:#1d2a24; --muted:#5d6b63;
+  --line:#e4e0d6; --brand:#1f6f54; --brand-ink:#12523d; --accent:#b8873b;
+  --shadow:0 1px 2px rgba(29,42,36,.06),0 8px 24px rgba(29,42,36,.06);
+  --radius:16px; --max:960px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12150f; --surface:#1a1f17; --ink:#eef0e8; --muted:#a3ac9d;
+  --line:#2a3024; --brand:#4fb58c; --brand-ink:#7fd3af; --accent:#d8a85a;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+}}
+:root[data-theme="dark"]{
+  --bg:#12150f; --surface:#1a1f17; --ink:#eef0e8; --muted:#a3ac9d;
+  --line:#2a3024; --brand:#4fb58c; --brand-ink:#7fd3af; --accent:#d8a85a;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--brand-ink)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+header.site{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:16px;height:60px}
+.brand{font-weight:800;letter-spacing:-.02em;color:var(--ink);text-decoration:none;font-size:18px}
+.brand .dot{color:var(--brand)}
+nav.site{margin-left:auto;display:flex;gap:18px}
+nav.site a{color:var(--muted);text-decoration:none;font-weight:600;font-size:15px}
+nav.site a:hover,nav.site a[aria-current]{color:var(--ink)}
+.hero{padding:72px 0 40px;text-align:center}
+.hero h1{font-size:clamp(34px,6vw,56px);line-height:1.05;letter-spacing:-.03em;margin:0 0 14px}
+.hero p{font-size:clamp(17px,2.4vw,20px);color:var(--muted);max-width:620px;margin:0 auto 26px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);margin-bottom:18px}
+.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;
+  padding:12px 22px;border-radius:999px;box-shadow:var(--shadow)}
+.btn:hover{background:var(--brand-ink)}
+.section{padding:14px 0 46px}
+.section h2{font-size:14px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:30px 0 14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow);margin-bottom:16px}
+.next{border:1px solid var(--brand);background:linear-gradient(180deg,color-mix(in srgb,var(--brand) 10%,var(--surface)),var(--surface))}
+.next .tag{display:inline-block;background:var(--brand);color:#fff;font-weight:700;font-size:12px;
+  letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.next h3{margin:12px 0 4px;font-size:24px;letter-spacing:-.01em}
+.kv{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:12px;color:var(--muted)}
+.kv b{color:var(--ink);font-weight:700}
+.horse h3{margin:0 0 2px;font-size:22px}
+.horse .meta{color:var(--muted);font-size:14px;margin-bottom:10px}
+.horse .blurb{margin:0 0 14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
+td.win{color:var(--brand-ink);font-weight:700}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:12px 0;border-bottom:1px solid var(--line)}
+.list li:last-child{border-bottom:0}
+.list .d{color:var(--accent);font-weight:700;font-size:13px}
+.list .t{font-weight:600;margin:2px 0}
+.list .s{color:var(--muted);font-size:14px}
+.cal li{display:flex;gap:14px;align-items:baseline}
+.cal .t,.cal .s{display:block}
+.cal .d{min-width:92px}
+.stamp{color:var(--muted);font-size:13px;margin:8px 0 0}
+footer.site{border-top:1px solid var(--line);margin-top:40px;padding:26px 0;color:var(--muted);font-size:14px}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+footer.site a{color:var(--muted)}
+.note{color:var(--muted);font-size:13px;font-style:italic}
+@media(max-width:560px){.hero{padding:52px 0 30px}.kv{gap:6px 16px}.cal .d{min-width:78px}}

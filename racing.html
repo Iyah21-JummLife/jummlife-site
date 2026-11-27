@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Racing · Jumm Life Media</title>
+<meta name="description" content="Following That's Fire and the stable — race record, what's next, and the racing calendar.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="./">Jumm Life <span class="dot">Media</span></a>
+  <nav class="site"><a href="./">Home</a><a href="racing.html" aria-current="page">Racing</a></nav>
+</div></header>
+
+<main class="wrap">
+  <section class="hero" style="padding:48px 0 18px">
+    <span class="eyebrow">The Stable</span>
+    <h1 style="font-size:clamp(30px,5vw,44px)">Following the horses</h1>
+    <p id="stableline">Race record, what's next, and the racing calendar — followed from public results.</p>
+  </section>
+
+  <div id="next"></div>
+
+  <section class="section">
+    <h2>The horses</h2>
+    <div id="horses"></div>
+  </section>
+
+  <section class="section">
+    <h2>Racing calendar</h2>
+    <div class="card"><ul class="list cal" id="calendar"></ul></div>
+  </section>
+
+  <section class="section">
+    <h2>Around the track</h2>
+    <div class="card"><ul class="list" id="news"></ul></div>
+    <p class="note">News and results are gathered from public racing sources; see each link for the original.</p>
+  </section>
+
+  <p class="stamp" id="stamp"></p>
+</main>
+
+<footer class="site"><div class="wrap">
+  <span>&copy; <span id="yr"></span> Jumm Life Media, LLC</span>
+  <span>&middot;</span><a href="./">Home</a>
+</div></footer>
+
+<script>
+const E=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const fmt=d=>{try{const[y,m,da]=d.split('-');return new Date(y,m-1,da).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}catch(e){return d}};
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+fetch('data/racing.json?v='+Date.now()).then(r=>r.json()).then(d=>{
+  if(d.stable)document.getElementById('stableline').textContent=d.stable+' — race record, what’s next, and the racing calendar, followed from public results.';
+
+  // next race (first horse that has one)
+  const nb=document.getElementById('next');
+  const h0=(d.horses||[]).find(h=>h.next);
+  if(h0){const n=h0.next;
+    const kv=[['When',fmt(n.date)+(n.post?' · '+n.post:'')],['Where',n.track+(n.race?' · '+n.race:'')],
+      ['Race',n.type||''],['Distance',n.distance||''],['Post',n.post_position||''],['Jockey',n.jockey||''],['Morning line',n.morning_line||'']]
+      .filter(x=>x[1]!=='').map(x=>`<span><b>${esc(x[0])}:</b> ${esc(x[1])}</span>`).join('');
+    nb.appendChild(E('div','card next',
+      `<span class="tag">Next start</span><h3>${esc(h0.name)}</h3>
+       <div class="kv">${kv}</div>${n.note?`<p class="note" style="margin-top:12px">${esc(n.note)}</p>`:''}`));
+  }
+
+  // horses
+  const hc=document.getElementById('horses');
+  (d.horses||[]).forEach(h=>{
+    const rows=(h.starts||[]).map(s=>{
+      const win=/^won/i.test(s.finish||'');
+      return `<tr><td>${esc(fmt(s.date))}</td><td>${esc(s.track)}</td><td>${esc(s.race)}</td><td class="${win?'win':''}">${esc(s.finish)}</td></tr>`;
+    }).join('');
+    const table=rows?`<table><thead><tr><th>Date</th><th>Track</th><th>Race</th><th>Finish</th></tr></thead><tbody>${rows}</tbody></table>`:'';
+    hc.appendChild(E('div','card horse',
+      `<h3>${esc(h.name)}</h3>
+       <div class="meta">${[h.trainer?'Trainer '+esc(h.trainer):'',h.sire?'by '+esc(h.sire):'',h.record?esc(h.record):''].filter(Boolean).join(' &middot; ')}</div>
+       ${h.blurb?`<p class="blurb">${esc(h.blurb)}</p>`:''}${table}`));
+  });
+
+  // calendar
+  const cal=document.getElementById('calendar');
+  (d.calendar||[]).forEach(c=>cal.appendChild(E('li','',
+    `<span class="d">${esc(fmt(c.date))}</span><span><span class="t">${esc(c.name)}</span><span class="s">${esc(c.track)}</span></span>`)));
+
+  // news
+  const nw=document.getElementById('news');
+  (d.news||[]).forEach(n=>nw.appendChild(E('li','',
+    `<div class="d">${esc(fmt(n.date))} &middot; ${esc(n.source)}</div>
+     <div class="t"><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a></div>
+     <div class="s">${esc(n.summary)}</div>`)));
+
+  if(d.as_of)document.getElementById('stamp').textContent='Updated '+fmt(d.as_of);
+}).catch(e=>{document.getElementById('horses').innerHTML='<div class="card">Racing update is loading or temporarily unavailable.</div>';});
+</script>
+</body>
+</html>
