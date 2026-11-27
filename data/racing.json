@@ -76,6 +76,26 @@
       "track": "Churchill Downs"
     },
     {
+      "date": "2027-01-02",
+      "name": "Smarty Jones Stakes",
+      "track": "Oaklawn Park"
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Southwest Stakes (G3)",
+      "track": "Oaklawn Park"
+    },
+    {
+      "date": "2027-03-13",
+      "name": "Rebel Stakes (G2)",
+      "track": "Oaklawn Park"
+    },
+    {
+      "date": "2027-04-10",
+      "name": "Arkansas Derby (G1)",
+      "track": "Oaklawn Park"
+    },
+    {
       "date": "2027-04-30",
       "name": "Kentucky Oaks (G1)",
       "track": "Churchill Downs"
