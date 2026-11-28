@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-28",
   "stable": "Ray Bryner Racing Stable",
   "horses": [
     {
@@ -38,18 +38,7 @@
           "finish": "7th of 11 (25-1)"
         }
       ],
-      "blurb": "A two-year-old by Flameaway who broke his maiden by a nose at Kentucky Downs and has hit the board against tough company at Churchill Downs.",
-      "next": {
-        "date": "2026-11-28",
-        "track": "Churchill Downs",
-        "race": "Race 7",
-        "post": "3:55 pm ET",
-        "distance": "1 mile on dirt",
-        "post_position": "6",
-        "jockey": "Emmanuel Esquivel",
-        "morning_line": "20/1",
-        "type": "allowance optional claiming"
-      }
+      "blurb": "A two-year-old by Flameaway who broke his maiden by a nose at Kentucky Downs and has hit the board against tough company at Churchill Downs."
     },
     {
       "name": "Gemini Time",
@@ -60,11 +49,6 @@
     }
   ],
   "calendar": [
-    {
-      "date": "2026-11-27",
-      "name": "Clark Stakes (G2)",
-      "track": "Churchill Downs"
-    },
     {
       "date": "2026-11-28",
       "name": "Kentucky Jockey Club Stakes (G2)",
@@ -108,6 +92,27 @@
   ],
   "news": [
     {
+      "date": "2026-11-27",
+      "title": "Bracket Buster dominates Clark weeks after Breeders' Cup dud",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Bracket_Buster_dominates_Clark_weeks_after_Breeders_Cup_dud_123",
+      "summary": "Bracket Buster, nearly scratched two hours before post over a sealed, sloppy Churchill track, won the Grade 2, $700,000 Clark Stakes on Friday for trainer Vicki Oliver, pushing past $1 million in earnings."
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Tam Tam runs win streak to 4 in Mrs. Revere",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Tam_Tam_runs_win_streak_to_4_in_Mrs_Revere_123",
+      "summary": "Tam Tam led at every call and cruised 5 1/4 lengths clear of Deep Learning to win Friday's Grade 2, $300,000 Mrs. Revere for 3-year-old fillies on the Churchill turf, her fourth straight stakes win."
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Just for Pipa brings family tribute onto Kentucky Derby trail",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Just_for_Pipa_brings_family_tribute_onto_Kentucky_Derby_trail_123",
+      "summary": "Saints or Sinners' unbeaten homebred Just for Pipa, named for co-owner Ana Maron's late father, makes his two-turn debut Saturday in the 100th Grade 2, $400,000 Kentucky Jockey Club - the same Stars of Tomorrow II card as That's Fire's Race 7."
+    },
+    {
       "date": "2026-11-26",
       "title": "Baffert filly Consequent rolls in Falls City, stays unbeaten",
       "source": "Horse Racing Nation",
@@ -120,27 +125,6 @@
       "source": "Horse Racing Nation",
       "url": "https://www.horseracingnation.com/news/Ocelli_remains_a_maiden_after_12th_start_at_Churchill_123",
       "summary": "Kentucky Derby third Ocelli ran fifth in a Thanksgiving maiden race on a sloppy track and is now winless in 12 starts. His $853,400 in earnings looks like a North American record for a maiden; Our Forefathers won the race."
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Laurel scraps Thanksgiving card after first race",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Laurel_scraps_Thanksgiving_card_after_first_race_123",
-      "summary": "Heavy rain and strong wind led Laurel Park to cancel its Thursday card after the opener. Racing resumes Friday through Sunday, with Preakness favorite Taj Mahal back in Saturday's City of Laurel Stakes."
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Thanksgiving Day Update: Coach Pope, Tiger Baby lead nine for McPeek on Saturday's Stars of Tomorrow II",
-      "source": "Churchill Downs",
-      "url": "https://www.churchilldowns.com/horses/news/churchill-downs-thanksgiving-day-update-coach-pope-tiger-baby-lead-nine-for-mcpeek-on-saturdays-stars-of-tomorrow-ii/",
-      "summary": "Kenny McPeek has nine 2-year-olds on Saturday's 12-race juvenile card (the same card as That's Fire's Race 7), led by 2-1 Kentucky Jockey Club favorite Coach Pope. Esquivel, That's Fire's rider, also has Coach Pope and Golden Rod starter Tiger Baby later that day."
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Oliver hopes Bracket Buster redeems himself Friday in Clark",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Oliver_hopes_Bracket_Buster_redeems_himself_Friday_in_Clark_123",
-      "summary": "Trainer Vicki Oliver wants Bracket Buster to put his Breeders' Cup Dirt Mile, where he reared at the start, behind him in Friday's $700,000 Clark. He is 5-1 from post 9 with Junior Alvarado; a top-five finish would push him past $1 million in earnings."
     }
   ]
 }
