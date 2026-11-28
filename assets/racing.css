@@ -1,19 +1,19 @@
 /* Jumm Life Racing — immersive layer (loaded after style.css on racing.html) */
-.rx{--turf:#1c6049;--turf-soft:#58b98d;--turf-deep:#0b2a1f;--bg:#070d0a}
+.rx{--turf:#1e4d8c;--turf-soft:#6ea0e0;--turf-deep:#0a1d38;--bg:#070b14}
 .rx body,.rx{background:var(--bg)}
 body.rx{background:var(--bg)}
 
 /* ---------- cinematic hero ---------- */
 .rhero{min-height:92vh;display:flex;align-items:center;background:var(--bg);
-  position:relative;overflow:hidden;border-bottom:1px solid #13241c}
+  position:relative;overflow:hidden;border-bottom:1px solid #142338}
 .rhero .layer{position:absolute;inset:-20%;z-index:0}
 .rhero .g1{background:
-  radial-gradient(42% 50% at 20% 18%,rgba(28,96,73,.75),transparent 60%),
-  radial-gradient(45% 55% at 85% 30%,rgba(16,70,52,.55),transparent 62%);
+  radial-gradient(42% 50% at 20% 18%,rgba(30,77,140,.75),transparent 60%),
+  radial-gradient(45% 55% at 85% 30%,rgba(14,45,90,.55),transparent 62%);
   animation:drift1 18s ease-in-out infinite alternate;filter:saturate(1.1)}
 .rhero .g2{background:
   radial-gradient(38% 46% at 70% 92%,rgba(196,151,59,.28),transparent 60%),
-  radial-gradient(30% 40% at 12% 88%,rgba(28,96,73,.4),transparent 60%);
+  radial-gradient(30% 40% at 12% 88%,rgba(30,77,140,.4),transparent 60%);
   animation:drift2 22s ease-in-out infinite alternate}
 .rhero .sweep{background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.05) 50%,transparent 58%);
   transform:translateX(-30%);animation:sweep 9s ease-in-out infinite}
@@ -35,21 +35,21 @@ body.rx{background:var(--bg)}
 @keyframes rise{to{transform:none}}
 .rhero .lede{color:#cdd4cd;max-width:560px;margin:26px 0 0;font-size:clamp(17px,2vw,20px)}
 .rhero .cta{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.rhero .scroll{margin-top:46px;display:inline-flex;align-items:center;gap:10px;color:#8fa69b;
+.rhero .scroll{margin-top:46px;display:inline-flex;align-items:center;gap:10px;color:#92a3c1;
   font-family:var(--sans);font-size:12px;letter-spacing:.18em;text-transform:uppercase}
-.rhero .scroll .ln{width:34px;height:1px;background:#3a564a;position:relative;overflow:hidden}
+.rhero .scroll .ln{width:34px;height:1px;background:#3a4c6c;position:relative;overflow:hidden}
 .rhero .scroll .ln::after{content:"";position:absolute;inset:0;background:var(--turf-soft);
   animation:track 2.2s cubic-bezier(.6,0,.2,1) infinite}
 @keyframes track{0%{transform:translateX(-100%)}60%,100%{transform:translateX(100%)}}
 
 /* ---------- live ticker (chatter) ---------- */
-.ticker{background:#04110b;border-top:1px solid #13241c;border-bottom:1px solid #13241c;overflow:hidden;
+.ticker{background:#050b16;border-top:1px solid #142338;border-bottom:1px solid #142338;overflow:hidden;
   position:relative}
 .ticker::before,.ticker::after{content:"";position:absolute;top:0;bottom:0;width:70px;z-index:2}
-.ticker::before{left:0;background:linear-gradient(90deg,#04110b,transparent)}
-.ticker::after{right:0;background:linear-gradient(270deg,#04110b,transparent)}
+.ticker::before{left:0;background:linear-gradient(90deg,#050b16,transparent)}
+.ticker::after{right:0;background:linear-gradient(270deg,#050b16,transparent)}
 .ticker-track{display:inline-flex;white-space:nowrap;padding:13px 0;animation:marq 34s linear infinite;
-  font-family:var(--sans);font-size:13px;letter-spacing:.06em;color:#bfe0cf;will-change:transform}
+  font-family:var(--sans);font-size:13px;letter-spacing:.06em;color:#c6d6f0;will-change:transform}
 .ticker:hover .ticker-track{animation-play-state:paused}
 .ticker-track span{padding:0 10px}
 .ticker-track .d{color:var(--gold-soft)}
@@ -57,27 +57,27 @@ body.rx{background:var(--bg)}
 @keyframes marq{to{transform:translateX(-50%)}}
 
 /* ---------- stat band ---------- */
-.statband{background:linear-gradient(180deg,#081510,#060e0a);border-bottom:1px solid #13241c}
+.statband{background:linear-gradient(180deg,#0a1322,#070b16);border-bottom:1px solid #142338}
 .statband .wrap{padding:clamp(48px,8vw,88px) 24px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;text-align:center}
 .stats .n{font-family:var(--serif);font-size:clamp(44px,7vw,72px);line-height:1;color:var(--cream)}
 .stats .n .u{color:var(--turf-soft);font-size:.5em;vertical-align:.25em;margin-left:.05em}
 .stats .l{font-family:var(--sans);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
-  color:#8fa69b;margin-top:12px}
-.stats .cell{padding:6px 4px;border-left:1px solid #13241c}
+  color:#92a3c1;margin-top:12px}
+.stats .cell{padding:6px 4px;border-left:1px solid #142338}
 .stats .cell:first-child{border-left:0}
 
 /* form line */
 .formwrap{margin-top:clamp(36px,6vw,56px);text-align:center}
 .formwrap .cap{font-family:var(--sans);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
-  color:#8fa69b;margin-bottom:16px}
+  color:#92a3c1;margin-bottom:16px}
 .formline{display:inline-flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:center}
 .fchip{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;
   font-family:var(--sans);font-weight:700;font-size:16px;color:#cdd4cd;border:1px solid #27413400;
-  background:#0e201890;border:1px solid #244133;position:relative}
-.fchip.win{color:#06140d;background:var(--turf-soft);border-color:var(--turf-soft);
-  box-shadow:0 0 0 4px rgba(88,185,141,.14)}
-.fchip .ar{position:absolute;right:-13px;color:#3a564a;font-size:12px}
+  background:#0e1a2e90;border:1px solid #243b5c;position:relative}
+.fchip.win{color:#05101f;background:var(--turf-soft);border-color:var(--turf-soft);
+  box-shadow:0 0 0 4px rgba(110,160,224,.14)}
+.fchip .ar{position:absolute;right:-13px;color:#3a4c6c;font-size:12px}
 .fchip:last-child .ar{display:none}
 
 /* section headings on dark already styled in style.css (.rx) */
