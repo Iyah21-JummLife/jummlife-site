@@ -93,3 +93,11 @@ body.rx{background:var(--bg)}
   .rhero .g1,.rhero .g2,.rhero .sweep,.kin>span,.rhero .scroll .ln::after,.ticker-track{animation:none!important}
   .kin>span{transform:none}
 }
+
+/* live post-time countdown (racecard) */
+.cdown{display:inline-flex;align-items:baseline;gap:12px;margin:14px 0 2px;
+  padding:10px 16px;border:1px solid #233b5e;border-radius:10px;background:rgba(30,77,140,.14)}
+.cdown .cl{font-family:var(--sans);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#92a3c1}
+.cdown .cdig{font-family:var(--serif);font-size:clamp(26px,4vw,38px);line-height:1;color:var(--cream);
+  font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.cdown .post{color:var(--turf-soft);font-family:var(--sans);font-weight:700;font-size:20px;letter-spacing:.02em}

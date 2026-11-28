@@ -135,7 +135,9 @@ fetch('data/racing.json?v='+Date.now()).then(r=>r.json()).then(d=>{
     document.getElementById('next').appendChild(E('div','feature reveal',
       `<span class="tag">Next start${cd?' · '+cd:''}</span>
        <h3>${esc(h0.name)}</h3><div class="sub">${esc(h0.trainer?('Trainer '+h0.trainer):'')}</div>
+       <div class="cdown" id="cdown" hidden><span class="cl">Time to post</span><span class="cdig" id="cdig"></span></div>
        <div class="grid">${kv}</div>${n.note?`<div class="foot">${esc(n.note)}</div>`:''}`));
+    startCountdown(n);
   }
 
   // ---- barn ----
@@ -170,6 +172,26 @@ fetch('data/racing.json?v='+Date.now()).then(r=>r.json()).then(d=>{
     const dur=900,st=performance.now();
     (function tick(now){const p=Math.min(1,(now-st)/dur);const e=1-Math.pow(1-p,3);
       el.textContent=Math.round(e*t);if(p<1)requestAnimationFrame(tick);})(st);}
+
+  // ---- live post-time countdown ----
+  function startCountdown(n){
+    const el=document.getElementById('cdown'),dig=document.getElementById('cdig');
+    const pm=String(n.post||'').match(/(\d{1,2}):(\d{2})\s*([ap])m/i);
+    if(!el||!dig||!pm)return;
+    const[Y,M,D]=n.date.split('-').map(Number);
+    let h=+pm[1]%12+(pm[3].toLowerCase()==='p'?12:0);const mi=+pm[2];
+    const base=Date.UTC(Y,M-1,D,h,mi);
+    const et=new Date(new Date(base).toLocaleString('en-US',{timeZone:'America/New_York'}));
+    const ut=new Date(new Date(base).toLocaleString('en-US',{timeZone:'UTC'}));
+    const target=base+(ut-et);
+    const pad=x=>String(x).padStart(2,'0');
+    (function tick(){const ms=target-Date.now();el.hidden=false;
+      if(ms<=-1800000){dig.textContent='At the post';return;}
+      if(ms<=0){dig.innerHTML='<span class="post">They’re off</span>';return;}
+      const d=Math.floor(ms/864e5),hh=Math.floor(ms%864e5/36e5),mm=Math.floor(ms%36e5/6e4),ss=Math.floor(ms%6e4/1e3);
+      dig.textContent=(d>0?d+'d ':'')+pad(hh)+':'+pad(mm)+':'+pad(ss);
+      setTimeout(tick,1000);})();
+  }
 
   // ---- subtle hero parallax ----
   if(!RM){const wrap=document.querySelector('.rhero .wrap');
