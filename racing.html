@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Jumm Life Racing</title>
-<meta name="description" content="Jumm Life Racing — follow the colours across America's great racetracks. Entries, form, and every result.">
+<title>French Family Racing Stables</title>
+<meta name="description" content="French Family Racing Stables — follow the colours across America's great racetracks. Entries, form, and every result.">
 <meta name="theme-color" content="#070d0a">
-<meta property="og:title" content="Jumm Life Racing">
+<meta property="og:title" content="French Family Racing Stables">
 <meta property="og:description" content="Follow the colours across America's great racetracks — entries, form, and every result.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/og-racing.png">
@@ -22,7 +22,7 @@
 </head>
 <body class="rx">
 <header class="mast"><div class="wrap">
-  <a class="lockup" href="./"><img src="assets/jumm-bloom.png" alt="Jumm Life"><span class="wm">Jumm Life <span class="rtag">Racing</span></span></a>
+  <a class="lockup" href="racing.html"><img src="assets/silks.svg" alt=""><span class="wm">French Family <span class="rtag">Racing</span></span></a>
   <nav><a href="./">Jumm Life Media</a><a href="racing.html" aria-current="page">Racing</a></nav>
 </div></header>
 
@@ -31,7 +31,7 @@
   <div class="grain"></div><span class="rail a"></span><span class="rail b"></span>
   <div class="wrap">
     <div class="rhero-copy">
-      <p class="eyebrow">Jumm Life Racing &middot; Est. 2026</p>
+      <p class="eyebrow">French Family Racing Stables &middot; Est. 2026</p>
       <h1 class="display">
         <span class="kin"><span style="animation-delay:.05s">The</span></span>
         <span class="kin"><span style="animation-delay:.14s">colours</span></span>
@@ -39,7 +39,7 @@
         <span class="kin"><span style="animation-delay:.32s">to</span></span>
         <span class="kin"><span style="animation-delay:.41s">post.</span></span>
       </h1>
-      <p class="lede">From the dawn gallops to the roar of the stretch — follow the Jumm Life silks across America's great racetracks, race by race. Every entry, every price, every result.</p>
+      <p class="lede">From the dawn gallops to the roar of the stretch — follow the stable's silks across America's great racetracks, race by race. Every entry, every price, every result.</p>
       <div class="cta">
         <a class="btn btn-primary" href="#next">See what's next</a>
         <a class="btn btn-ghost" href="#record">The record</a>
@@ -47,7 +47,7 @@
       <span class="scroll"><span class="ln"></span> Scroll</span>
     </div>
     <figure class="hero-silks">
-      <img src="assets/silks.svg" alt="Jumm Life Racing silks — pink and light-blue stripes, black sleeves and cap">
+      <img src="assets/silks.svg" alt="French Family Racing Stables silks — pink and light-blue stripes, black sleeves and cap">
       <figcaption>Our colours &middot; registered with The Jockey Club</figcaption>
     </figure>
   </div>
@@ -89,9 +89,9 @@
 </div></main>
 
 <footer class="foot"><div class="wrap">
-  <img src="assets/jumm-bloom.png" alt="Jumm Life Racing" style="height:46px">
+  <img src="assets/silks.svg" alt="French Family Racing Stables" style="height:62px">
   <div class="links"><a href="./">Jumm Life Media</a><a href="racing.html">Racing</a></div>
-  <p class="fine">&copy; <span id="yr"></span> Jumm Life Media, LLC &middot; Jumm Life Racing</p>
+  <p class="fine">&copy; <span id="yr"></span> French Family Racing Stables, LLC &middot; backed by Jumm Life Media</p>
 </div></footer>
 
 <script>
@@ -122,7 +122,7 @@ fetch('data/racing.json?v='+Date.now()).then(r=>r.json()).then(d=>{
   if(formSeq)items.push(`<b>${esc(lead.name)}</b> form ${formSeq}`);
   const win=starts.find(s=>/won|1st/i.test(s.finish));
   if(win)items.push(`Won ${esc(win.track)}${prc(win.finish)?' at '+prc(win.finish):''}`);
-  items.push('The colours of Jumm Life Racing');
+  items.push('The colours of French Family Racing Stables');
   const row=items.filter(Boolean).map(t=>`<span>${t}</span>`).join('<span class="d">&#9670;</span>');
   document.getElementById('tickertrack').innerHTML=row+'<span class="d">&#9670;</span>'+row+'<span class="d">&#9670;</span>';
 

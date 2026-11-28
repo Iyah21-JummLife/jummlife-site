@@ -123,3 +123,7 @@ body.rx{background:var(--bg)}
 .press-row a{font-family:var(--serif);font-size:clamp(18px,2.6vw,26px);color:#9aa6bf;text-decoration:none;
   letter-spacing:.01em;transition:color .2s,opacity .2s;opacity:.85}
 .press-row a:hover{color:var(--cream);opacity:1}
+
+/* longer stable wordmark fits the masthead */
+.rx .mast .wm{font-size:18px;letter-spacing:.07em}
+@media(max-width:620px){.rx .mast .wm{font-size:13.5px;letter-spacing:.03em}}
