@@ -158,3 +158,101 @@ td .dt{font-variant-numeric:tabular-nums;color:var(--muted)}
   .cal li{grid-template-columns:96px 1fr;gap:14px}
 }
 @media(max-width:400px){.mast nav a:not([aria-current]){display:none}}
+
+/* ===== scroll reveal (both pages) ===== */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+.btn,.news .hl a,.lockup,.mast nav a{transition:.22s}
+
+/* ===== Jumm Life RACING — sub-brand (body.rx) ===== */
+.rx{--turf:#1c6049;--turf-soft:#4aa37c;--turf-deep:#0e3626;--turf-line:#16402f;
+    background:#0d0f0d}
+.rx .mast{background:#000;border-bottom-color:#17211b}
+.rx .mast .wm .rtag{color:var(--turf-soft);letter-spacing:.18em}
+.rx .mast nav a:hover,.rx .mast nav a[aria-current]{color:var(--turf-soft)}
+
+/* racing hero — cinematic */
+.rhero{position:relative;background:#000;color:var(--cream);overflow:hidden;
+  border-bottom:1px solid #17211b}
+.rhero::before{content:"";position:absolute;inset:0;
+  background:radial-gradient(80% 70% at 18% 8%,rgba(28,96,73,.5),transparent 60%),
+             radial-gradient(70% 70% at 92% 100%,rgba(196,151,59,.15),transparent 55%)}
+.rhero::after{content:"";position:absolute;inset:0;opacity:.5;
+  background:repeating-linear-gradient(115deg,transparent 0 38px,rgba(255,255,255,.012) 38px 39px)}
+.rhero .wrap{position:relative;z-index:1;padding:clamp(64px,11vw,112px) 24px clamp(52px,8vw,84px)}
+.rhero .eyebrow{color:var(--turf-soft)}
+.rhero h1{font-size:clamp(42px,8vw,86px);color:var(--cream);margin:14px 0 0;max-width:12ch}
+.rhero .lede{color:#c6ccc5;max-width:540px;margin:20px 0 0}
+.nextchip{margin-top:30px;display:inline-flex;align-items:center;gap:14px;text-decoration:none;
+  background:rgba(28,96,73,.16);border:1px solid var(--turf-line);border-radius:999px;
+  padding:9px 10px 9px 18px;color:var(--cream);font-family:var(--sans)}
+.nextchip:hover{border-color:var(--turf-soft);color:var(--cream)}
+.nextchip .live{width:8px;height:8px;border-radius:50%;background:var(--turf-soft);
+  box-shadow:0 0 0 0 rgba(74,163,124,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(74,163,124,.55)}70%{box-shadow:0 0 0 9px rgba(74,163,124,0)}100%{box-shadow:0 0 0 0 rgba(74,163,124,0)}}
+.nextchip .lbl{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--turf-soft)}
+.nextchip .txt{font-size:14.5px;letter-spacing:.02em}
+.nextchip .go{width:30px;height:30px;border-radius:50%;background:var(--cream);color:#000;
+  display:grid;place-items:center;font-size:15px}
+@media(prefers-reduced-motion:reduce){.nextchip .live{animation:none}}
+
+.rx .band.paper{background:#0d0f0d}
+.rx .sec-head h2{color:var(--cream)}
+.rx .sec-head .eyebrow{color:var(--turf-soft)}
+.rx .count{font-family:var(--sans);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--turf-soft);text-align:center;margin:-6px 0 30px}
+
+/* racecard feature (dark, turf-edged) */
+.rx .feature{background:linear-gradient(180deg,#10231b,#0b140f);border:1px solid var(--turf-line);
+  border-top:2px solid var(--turf)}
+.rx .feature::after{background:radial-gradient(90% 120% at 100% 0,rgba(28,96,73,.5),transparent 55%)}
+.rx .feature .tag{background:var(--turf-soft);color:#04130d}
+.rx .feature .sub{color:var(--turf-soft)}
+.rx .feature .foot{border-top-color:var(--turf-line)}
+
+/* cards on dark */
+.rx .card{background:#13171400;background:#141a16;border:1px solid #1e2a22;box-shadow:none}
+.rx .horse h3,.rx .cal .what,.rx .news .hl{color:var(--cream)}
+.rx .horse .blurb{color:#c3c9c2}
+.rx .horse .meta b{color:var(--cream)}
+.rx .horse .pill{color:var(--turf-soft);border-color:#27362c}
+.rx thead th{color:#8aa397;border-bottom-color:var(--turf)}
+.rx tbody td{color:#d4d8d2;border-bottom-color:#202a23}
+.rx td.win{color:var(--turf-soft)}
+.rx td .dt{color:#9aa49a}
+.rx .cal li{border-bottom-color:#202a23}
+.rx .cal .when{color:var(--turf-soft)}
+.rx .cal .where{color:#9aa49a}
+.rx .news li{border-bottom-color:#202a23}
+.rx .news .src{color:var(--turf-soft)}
+.rx .news .sm{color:#9aa49a}
+.rx .news .hl a:hover{color:var(--turf-soft)}
+.rx .note,.rx .stamp{color:#7d867d}
+.rx .foot{background:#000;border-top:1px solid #17211b}
+.rx .foot .links a:hover{color:var(--turf-soft)}
+
+/* ===== venture handoff card (landing → racing) ===== */
+.venture{display:grid;grid-template-columns:1fr 240px;align-items:stretch;gap:0;
+  background:linear-gradient(180deg,#10231b,#0b140f);border:1px solid #1b3328;
+  border-top:2px solid #1c6049;border-radius:12px;overflow:hidden;text-decoration:none;
+  box-shadow:var(--shadow);transition:transform .3s ease,box-shadow .3s ease}
+.venture:hover{transform:translateY(-3px);box-shadow:0 1px 2px rgba(0,0,0,.2),0 26px 50px -22px rgba(0,0,0,.5)}
+.venture-body{padding:clamp(28px,4vw,44px);color:var(--cream)}
+.venture .venture-tag{color:#4aa37c}
+.venture h2{font-size:clamp(30px,4.4vw,44px);color:var(--cream);margin:12px 0 10px}
+.venture h2 span{color:#4aa37c}
+.venture-body p{color:#c3c9c2;max-width:52ch;margin:0 0 18px}
+.venture-go{font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--gold-soft)}
+.venture:hover .venture-go{color:var(--gold)}
+.venture-art{position:relative;background:#0a120d;display:grid;place-items:center;
+  border-left:1px solid #17271e}
+.venture-art::before{content:"";position:absolute;inset:0;
+  background:radial-gradient(70% 70% at 50% 40%,rgba(28,96,73,.45),transparent 60%)}
+.venture-art img{position:relative;width:118px;height:auto;opacity:.92}
+@media(max-width:640px){
+  .venture{grid-template-columns:1fr}
+  .venture-art{min-height:140px;border-left:0;border-top:1px solid #17271e}
+  .venture-art img{width:92px}
+}

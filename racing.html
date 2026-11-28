@@ -3,9 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Racing · Jumm Life Media</title>
-<meta name="description" content="Following the stable — race record, what's next, and the racing calendar.">
+<title>Jumm Life Racing</title>
+<meta name="description" content="Jumm Life Racing — following the stable. Race record, what's next, and the racing calendar.">
 <meta name="theme-color" content="#000000">
+<meta property="og:title" content="Jumm Life Racing">
+<meta property="og:description" content="Following the stable — race record, what's next, and the racing calendar.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og-racing.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/jumm-bloom.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,59 +19,74 @@
 <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body class="rx">
 <header class="mast"><div class="wrap">
-  <a class="lockup" href="./"><img src="assets/jumm-bloom.png" alt="Jumm Life"><span class="wm">Jumm Life</span></a>
-  <nav><a href="./">Home</a><a href="racing.html" aria-current="page">Racing</a></nav>
+  <a class="lockup" href="./"><img src="assets/jumm-bloom.png" alt="Jumm Life"><span class="wm">Jumm Life <span class="rtag">Racing</span></span></a>
+  <nav><a href="./">Jumm Life Media</a><a href="racing.html" aria-current="page">Racing</a></nav>
 </div></header>
 
-<section class="page-intro"><div class="wrap">
-  <p class="eyebrow">The Stable</p>
-  <h1 class="display">Following the horses</h1>
-  <p class="lede" id="stableline">Race record, what's next, and the racing calendar — followed from public results.</p>
+<section class="rhero"><div class="wrap">
+  <p class="eyebrow">Jumm Life Racing</p>
+  <h1 class="display">Following the colours.</h1>
+  <p class="lede" id="stableline">A stable in the making — tracked race by race, from the entries to the wire.</p>
+  <a class="nextchip" id="nextchip" href="#next" hidden>
+    <span class="live"></span>
+    <span><span class="lbl" id="chiplbl">Next start</span><br><span class="txt" id="chiptxt"></span></span>
+    <span class="go">&rarr;</span>
+  </a>
 </div></section>
 
 <main class="band paper"><div class="wrap">
-  <div id="next"></div>
+  <div id="next" style="margin-bottom:48px"></div>
 
-  <div class="sec-head" style="margin-top:8px"><p class="eyebrow">The Horses</p><h2 class="display">In the barn</h2></div>
+  <div class="sec-head reveal"><p class="eyebrow">The Stable</p><h2 class="display">In the barn</h2></div>
   <div id="horses"></div>
 
-  <div class="sec-head" style="margin-top:46px"><p class="eyebrow">On the Calendar</p><h2 class="display">Dates to watch</h2></div>
-  <div class="card"><ul class="cal" id="calendar"></ul></div>
+  <div class="sec-head reveal" style="margin-top:46px"><p class="eyebrow">On the Calendar</p><h2 class="display">Dates to watch</h2></div>
+  <div class="card reveal"><ul class="cal" id="calendar"></ul></div>
 
-  <div class="sec-head" style="margin-top:46px"><p class="eyebrow">Around the Track</p><h2 class="display">Racing news</h2></div>
-  <div class="card"><ul class="news" id="news"></ul></div>
+  <div class="sec-head reveal" style="margin-top:46px"><p class="eyebrow">Around the Track</p><h2 class="display">Racing news</h2></div>
+  <div class="card reveal"><ul class="news" id="news"></ul></div>
   <p class="note">News and results are gathered from public racing sources; follow each link for the original.</p>
 
   <p class="stamp" id="stamp"></p>
 </div></main>
 
 <footer class="foot"><div class="wrap">
-  <img src="assets/jumm-life-logo.png" alt="Jumm Life Media">
-  <div class="links"><a href="./">Home</a><a href="racing.html">Racing</a></div>
-  <p class="fine">&copy; <span id="yr"></span> Jumm Life Media, LLC &middot; Boca Raton, Florida</p>
+  <img src="assets/jumm-bloom.png" alt="Jumm Life Racing" style="height:46px">
+  <div class="links"><a href="./">Jumm Life Media</a><a href="racing.html">Racing</a></div>
+  <p class="fine">&copy; <span id="yr"></span> Jumm Life Media, LLC &middot; Jumm Life Racing</p>
 </div></footer>
 
 <script>
 const E=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const fmt=d=>{try{const[y,m,da]=d.split('-');return new Date(y,m-1,da).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}catch(e){return d}};
+const wkday=d=>{try{const[y,m,da]=d.split('-');return new Date(y,m-1,da).toLocaleDateString('en-US',{weekday:'short'})}catch(e){return''}};
+const daysTo=d=>{try{const[y,m,da]=d.split('-');const t=new Date(y,m-1,da);const now=new Date();now.setHours(0,0,0,0);return Math.round((t-now)/86400000)}catch(e){return null}};
 document.getElementById('yr').textContent=new Date().getFullYear();
 
 fetch('data/racing.json?v='+Date.now()).then(r=>r.json()).then(d=>{
-  if(d.stable)document.getElementById('stableline').textContent=d.stable+' — race record, what’s next, and the racing calendar, followed from public results.';
-
   const h0=(d.horses||[]).find(h=>h.next);
-  if(h0){const n=h0.next;
+
+  // hero chip + countdown
+  if(h0){const n=h0.next,dd=daysTo(n.date);
+    const when=dd===0?'Today':dd===1?'Tomorrow':dd>1?('in '+dd+' days'):wkday(n.date)+' '+fmt(n.date);
+    document.getElementById('chiplbl').textContent='Next start · '+when;
+    document.getElementById('chiptxt').textContent=`${h0.name} · ${n.track}${n.race?' · '+n.race:''}`;
+    const c=document.getElementById('nextchip');c.hidden=false;
+  }
+
+  // feature racecard
+  if(h0){const n=h0.next,dd=daysTo(n.date);
+    const cd=dd===0?'Runs today':dd===1?'Runs tomorrow':dd>1?('Runs in '+dd+' days'):'';
     const kv=[['When',fmt(n.date)+(n.post?' · '+n.post:'')],['Where',n.track+(n.race?' · '+n.race:'')],
       ['Race',n.type||''],['Distance',n.distance||''],['Post',n.post_position||''],['Jockey',n.jockey||''],['Morning line',n.morning_line||'']]
       .filter(x=>x[1]!=='').map(x=>`<div><div class="k">${esc(x[0])}</div><div class="v">${esc(x[1])}</div></div>`).join('');
-    document.getElementById('next').appendChild(E('div','feature',
-      `<span class="tag">Next start</span>
+    document.getElementById('next').appendChild(E('div','feature reveal',
+      `<span class="tag">Next start${cd?' · '+cd:''}</span>
        <h3>${esc(h0.name)}</h3><div class="sub">${esc(h0.trainer?('Trainer '+h0.trainer):'')}</div>
        <div class="grid">${kv}</div>${n.note?`<div class="foot">${esc(n.note)}</div>`:''}`));
-    document.getElementById('next').style.marginBottom='48px';
   }
 
   const hc=document.getElementById('horses');
@@ -77,7 +97,7 @@ fetch('data/racing.json?v='+Date.now()).then(r=>r.json()).then(d=>{
     }).join('');
     const table=rows?`<table><thead><tr><th>Date</th><th>Track</th><th>Race</th><th>Finish</th></tr></thead><tbody>${rows}</tbody></table>`:'';
     const meta=[h.trainer?'Trainer '+esc(h.trainer):'',h.sire?'by '+esc(h.sire):''].filter(Boolean).join(' &middot; ');
-    hc.appendChild(E('div','card horse',
+    hc.appendChild(E('div','card horse reveal',
       `<div class="name"><h3>${esc(h.name)}</h3>${h.record?`<span class="pill">${esc(h.record)}</span>`:''}</div>
        ${meta?`<p class="meta">${meta}</p>`:''}
        ${h.blurb?`<p class="blurb">${esc(h.blurb)}</p>`:''}${table}`));
@@ -94,6 +114,10 @@ fetch('data/racing.json?v='+Date.now()).then(r=>r.json()).then(d=>{
      <div class="sm">${esc(n.summary)}</div>`)));
 
   if(d.as_of)document.getElementById('stamp').textContent='Updated '+fmt(d.as_of);
+
+  // reveal on scroll
+  const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 }).catch(e=>{document.getElementById('horses').innerHTML='<div class="card">Racing update is loading or temporarily unavailable.</div>';});
 </script>
 </body>

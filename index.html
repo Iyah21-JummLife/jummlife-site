@@ -8,6 +8,8 @@
 <meta property="og:title" content="Jumm Life Media">
 <meta property="og:description" content="A media and operations company.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="assets/og-home.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="assets/jumm-bloom.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,25 +29,37 @@
   <img class="bloom" src="assets/jumm-life-logo.png" alt="Jumm Life Media">
   <p class="eyebrow">Jumm Life Media, LLC</p>
   <h1 class="display">Media &amp; operations,<br>run with intention.</h1>
-  <p class="lede">A company that builds, manages, and quietly keeps things moving — and follows a racehorse or two along the way.</p>
+  <p class="lede">A company that builds, manages, and quietly keeps things moving behind the scenes.</p>
   <div class="cta">
-    <a class="btn btn-primary" href="racing.html">Follow the racing</a>
-    <a class="btn btn-ghost" href="#about">What we do</a>
+    <a class="btn btn-primary" href="#ventures">What we do</a>
+    <a class="btn btn-ghost" href="racing.html">The stable</a>
   </div>
 </div></section>
 
-<section class="band cream" id="about"><div class="wrap">
-  <div class="sec-head">
+<section class="band cream" id="ventures"><div class="wrap">
+  <div class="sec-head reveal">
     <p class="eyebrow">The Company</p>
     <h2 class="display">Quiet work, done well.</h2>
     <hr class="rule center">
     <p class="lede">Jumm Life Media is a small, privately held company. We keep the day-to-day running smoothly so the big things can happen on time.</p>
   </div>
-  <div class="trio">
+  <div class="trio reveal">
     <div class="cell"><span class="dot"></span><h3>Build</h3><p>We create and maintain the systems and media that keep the work moving.</p></div>
     <div class="cell"><span class="dot"></span><h3>Manage</h3><p>Operations, schedules, and the details — handled with care and discretion.</p></div>
-    <div class="cell"><span class="dot"></span><h3>Follow</h3><p>And when the horses run, we're trackside in spirit, cheering them home.</p></div>
+    <div class="cell"><span class="dot"></span><h3>Follow</h3><p>And when our horses run, we're trackside in spirit, cheering them home.</p></div>
   </div>
+</div></section>
+
+<section class="band ivory"><div class="wrap">
+  <a class="venture reveal" href="racing.html">
+    <div class="venture-body">
+      <p class="eyebrow venture-tag">A Jumm Life stable</p>
+      <h2 class="display">Jumm Life <span>Racing</span></h2>
+      <p>Follow the colours trackside — our horses' entries, form, and the races ahead, updated as results come in.</p>
+      <span class="venture-go">Enter the stable &rarr;</span>
+    </div>
+    <div class="venture-art" aria-hidden="true"><img src="assets/jumm-bloom.png" alt=""></div>
+  </a>
 </div></section>
 
 <footer class="foot"><div class="wrap">
@@ -53,6 +67,10 @@
   <div class="links"><a href="./">Home</a><a href="racing.html">Racing</a></div>
   <p class="fine">&copy; <span id="yr"></span> Jumm Life Media, LLC &middot; Boca Raton, Florida</p>
 </div></footer>
-<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
