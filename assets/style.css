@@ -322,3 +322,10 @@ td .dt{font-variant-numeric:tabular-nums;color:var(--muted)}
 .hero .bloom{animation:bloomin 1.3s cubic-bezier(.19,1,.22,1) both}
 @keyframes bloomin{from{opacity:0;transform:translateY(10px) scale(.94)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.hero .bloom{animation:none}.prow::before{transition:none}}
+
+/* partner invitation band */
+.partner{background:var(--charcoal);color:var(--cream);text-align:center}
+.partner .wrap{padding:clamp(66px,10vw,112px) 24px;max-width:780px}
+.partner .eyebrow{color:var(--gold-soft)}
+.partner h2{font-size:clamp(30px,4.8vw,52px);color:var(--cream);margin:14px 0 0}
+.partner .plede{color:#cdc9bf;font-size:clamp(18px,2.2vw,21px);line-height:1.6;margin:22px auto 0;max-width:580px}
