@@ -307,3 +307,18 @@ td .dt{font-variant-numeric:tabular-nums;color:var(--muted)}
   .prow p{grid-column:1 / -1;margin-top:-4px}
   .prow h3{grid-column:2}
 }
+
+/* ===== landing craft polish ===== */
+.prow{position:relative;transition:background .25s ease}
+.prow::before{content:"";position:absolute;left:-20px;top:40px;width:0;height:1px;background:var(--gold);transition:width .35s ease}
+.prow:hover{background:color-mix(in srgb,var(--gold) 5%,transparent)}
+.prow:hover::before{width:12px}
+.prow .num,.prow h3{transition:color .25s ease,transform .25s ease}
+.prow:hover .num{color:var(--gold-deep)}
+.prow:hover h3{transform:translateX(3px)}
+.since{text-align:center;font-family:var(--serif);font-size:clamp(19px,2.3vw,24px);color:var(--muted);
+  margin:clamp(34px,5vw,52px) auto 0;max-width:640px;position:relative;padding-top:26px}
+.since::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:40px;height:1px;background:var(--gold)}
+.hero .bloom{animation:bloomin 1.3s cubic-bezier(.19,1,.22,1) both}
+@keyframes bloomin{from{opacity:0;transform:translateY(10px) scale(.94)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.hero .bloom{animation:none}.prow::before{transition:none}}
