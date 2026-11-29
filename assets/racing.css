@@ -127,3 +127,6 @@ body.rx{background:var(--bg)}
 /* longer stable wordmark fits the masthead */
 .rx .mast .wm{font-size:18px;letter-spacing:.07em}
 @media(max-width:620px){.rx .mast .wm{font-size:13.5px;letter-spacing:.03em}}
+
+/* softened form chips for tougher runs */
+.rx .fchip.mut{color:#67728a;background:#0b1424;border-color:#19243a}

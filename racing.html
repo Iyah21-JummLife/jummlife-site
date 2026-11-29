@@ -62,7 +62,7 @@
 <section class="statband" id="record"><div class="wrap">
   <div class="sec-head reveal"><p class="eyebrow">The Record So Far</p><h2 class="display">Form in numbers</h2></div>
   <div class="stats reveal" id="stats"></div>
-  <div class="formwrap reveal"><div class="cap">Form &mdash; last five starts</div><div class="formline" id="formline"></div></div>
+  <div class="formwrap reveal"><div class="cap">Form &mdash; by start</div><div class="formline" id="formline"></div></div>
 </div></section>
 
 <section class="press"><div class="wrap reveal">
@@ -138,8 +138,10 @@ fetch('data/racing.json?v='+Date.now()).then(r=>r.json()).then(d=>{
 
   // ---- form line ----
   const fl=document.getElementById('formline');
-  starts.forEach(s=>{const p=pos(s.finish),w=p===1;
-    fl.appendChild(E('div','fchip'+(w?' win':''),`${esc(p)}<span class="ar">&rsaquo;</span>`));});
+  starts.forEach(s=>{const p=pos(s.finish),w=p===1,placed=(p>=1&&p<=3);
+    const cls='fchip'+(w?' win':placed?'':' mut');
+    const label=(p===''||p==null)?'&ndash;':esc(p);
+    fl.appendChild(E('div',cls,`${label}<span class="ar">&rsaquo;</span>`));});
 
   // ---- next racecard ----
   if(h0){const n=h0.next,dd=daysTo(n.date);
