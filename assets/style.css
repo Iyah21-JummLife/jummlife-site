@@ -329,3 +329,5 @@ td .dt{font-variant-numeric:tabular-nums;color:var(--muted)}
 .partner .eyebrow{color:var(--gold-soft)}
 .partner h2{font-size:clamp(30px,4.8vw,52px);color:var(--cream);margin:14px 0 0}
 .partner .plede{color:#cdc9bf;font-size:clamp(18px,2.2vw,21px);line-height:1.6;margin:22px auto 0;max-width:580px}
+
+.partner-cta{margin-top:32px}
