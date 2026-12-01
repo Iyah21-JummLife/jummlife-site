@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "stable": "Ray Bryner Racing Stable",
   "horses": [
     {
@@ -88,6 +88,27 @@
   ],
   "news": [
     {
+      "date": "2026-12-01",
+      "title": "First Look: Remsen and Cigar Mile headline 8-stakes Belmont weekend",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/First_Look_remsen_demoiselle_cigar_mile_highlight_belmont_weekend_123",
+      "summary": "HRN previews an eight-stakes weekend at Belmont at the Big A, led by the Grade 2 Remsen and Grade 2 Demoiselle (Kentucky Derby and Oaks points races) and the Grade 1 Cigar Mile for older horses."
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Monday works: Grade 1 winner Lush Lips leads 10",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Monday_works_Grade_1_winner_Lush_Lips_leads_10_123",
+      "summary": "HRN's Monday worktab roundup lists 10 notable published workouts, headed by Grade 1 winner Lush Lips."
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Kentucky gaming regulators consider fixed-odds wagering",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Kentucky_gaming_regulators_consider_fixed_odds_wagering_123",
+      "summary": "Kentucky's horse racing and gaming regulators are weighing whether to allow fixed-odds wagering in the state, a potential change to how bets are priced at Kentucky tracks."
+    },
+    {
       "date": "2026-11-30",
       "title": "Kentucky Derby Future Wager Pool 2: U.S.S. Valor leads the way",
       "source": "Horse Racing Nation",
@@ -100,27 +121,6 @@
       "source": "Horse Racing Nation",
       "url": "https://www.horseracingnation.com/news/Churchill_Spendthrift_Farm_wins_inaugural_Sire_Power_competition_123",
       "summary": "Spendthrift Farm won the first Sire Power competition, the non-betting sires' skins game run on Churchill's Stars of Tomorrow II juvenile card (the same Nov 28 card as That's Fire's Race 7)."
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Showa banks 10 Derby points in Kentucky Jockey Club",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Showa_saves_ground_and_pounces_in_Kentucky_Jockey_Club_123",
-      "summary": "Showa saved ground and pounced to win Saturday's Grade 2 Kentucky Jockey Club at Churchill, banking 10 Kentucky Derby qualifying points. It headlined the all-juvenile Stars of Tomorrow II card that also carried That's Fire's Race 7."
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Spectacular Sam jumps onto Oaks trail with Golden Rod win",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Spectacular_Sam_jumps_onto_Oaks_trail_with_Golden_Rod_win_123",
-      "summary": "Spectacular Sam won Saturday's Grade 2 Fasig-Tipton Golden Rod for 2-year-old fillies at Churchill, earning Kentucky Oaks points on the same Stars of Tomorrow II card as That's Fire's Race 7."
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Bracket Buster dominates Clark weeks after Breeders' Cup dud",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Bracket_Buster_dominates_Clark_weeks_after_Breeders_Cup_dud_123",
-      "summary": "Bracket Buster, nearly scratched two hours before post over a sealed, sloppy Churchill track, won the Grade 2, $700,000 Clark Stakes on Friday for trainer Vicki Oliver, pushing past $1 million in earnings."
     }
   ]
 }
