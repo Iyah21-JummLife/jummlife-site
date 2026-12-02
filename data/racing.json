@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "stable": "Ray Bryner Racing Stable",
   "horses": [
     {
@@ -88,6 +88,27 @@
   ],
   "news": [
     {
+      "date": "2026-12-02",
+      "title": "Santa Anita announces 81 stakes across winter and spring meets",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Santa_Anita_announces_81_stakes_across_winter_spring_meets_123",
+      "summary": "Santa Anita unveiled an 81-race stakes program across its winter and spring meets."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Kentucky Derby 2027 futures: Showa debuts after Kentucky Jockey Club win",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Kentucky_Derby_2027_futures_Showa_debuts_after_Kentucky_Jockey_Club_win_123",
+      "summary": "Kentucky Jockey Club (G2) winner Showa headlines the latest Kentucky Derby 2027 futures look on the Road to the Derby."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "HISA report shows year-over-year decline in racing fatalities",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/HISA_report_shows_year_over_year_decline_in_fatalities_123",
+      "summary": "HISA's latest safety report shows a year-over-year decline in racing fatalities."
+    },
+    {
       "date": "2026-12-01",
       "title": "First Look: Remsen and Cigar Mile headline 8-stakes Belmont weekend",
       "source": "Horse Racing Nation",
@@ -100,27 +121,6 @@
       "source": "Horse Racing Nation",
       "url": "https://www.horseracingnation.com/news/Monday_works_Grade_1_winner_Lush_Lips_leads_10_123",
       "summary": "HRN's Monday worktab roundup lists 10 notable published workouts, headed by Grade 1 winner Lush Lips."
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Kentucky gaming regulators consider fixed-odds wagering",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Kentucky_gaming_regulators_consider_fixed_odds_wagering_123",
-      "summary": "Kentucky's horse racing and gaming regulators are weighing whether to allow fixed-odds wagering in the state, a potential change to how bets are priced at Kentucky tracks."
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Kentucky Derby Future Wager Pool 2: U.S.S. Valor leads the way",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Kentucky_Derby_Future_Wager_Pool_2_U_S_S_Valor_leads_the_way_123",
-      "summary": "Champagne Stakes (G1) winner U.S.S. Valor drew the most support of any individual horse in Pool 2 of the Kentucky Derby Future Wager, closing Sunday as the 7-1 second choice behind the 9-5 'all others' field for the 2027 Derby at Churchill Downs."
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Spendthrift Farm wins inaugural Sire Power competition at Churchill Downs",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Churchill_Spendthrift_Farm_wins_inaugural_Sire_Power_competition_123",
-      "summary": "Spendthrift Farm won the first Sire Power competition, the non-betting sires' skins game run on Churchill's Stars of Tomorrow II juvenile card (the same Nov 28 card as That's Fire's Race 7)."
     }
   ]
 }
