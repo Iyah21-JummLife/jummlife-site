@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "stable": "Ray Bryner Racing Stable",
   "horses": [
     {
@@ -88,6 +88,27 @@
   ],
   "news": [
     {
+      "date": "2026-12-03",
+      "title": "Cigar Mile 2026: Odds, analysis for Belmont's Saturday feature",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Cigar_Mile_2026_Odds_analysis_for_Belmont_Park_s_Saturday_feature_123",
+      "summary": "HRN posted odds and analysis for Saturday's Grade 1 Cigar Mile, the feature of Belmont at the Big A's eight-stakes weekend."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Casse confirms Nitrogen is pointed to the Pegasus World Cup",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Casse_confirms_that_Nitrogen_is_pointed_to_Pegasus_World_Cup_123",
+      "summary": "Trainer Mark Casse confirmed Nitrogen is being pointed to the Jan. 24 Pegasus World Cup at Gulfstream Park."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Churchill announcer Travis Stone goes viral for call of Mister Mmmmm",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Churchill_announcer_Stone_goes_viral_for_call_of_Mister_Mmmmm_123",
+      "summary": "Churchill Downs track announcer Travis Stone's race call of a horse named Mister Mmmmm went viral."
+    },
+    {
       "date": "2026-12-02",
       "title": "Santa Anita announces 81 stakes across winter and spring meets",
       "source": "Horse Racing Nation",
@@ -100,27 +121,6 @@
       "source": "Horse Racing Nation",
       "url": "https://www.horseracingnation.com/news/Kentucky_Derby_2027_futures_Showa_debuts_after_Kentucky_Jockey_Club_win_123",
       "summary": "Kentucky Jockey Club (G2) winner Showa headlines the latest Kentucky Derby 2027 futures look on the Road to the Derby."
-    },
-    {
-      "date": "2026-12-02",
-      "title": "HISA report shows year-over-year decline in racing fatalities",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/HISA_report_shows_year_over_year_decline_in_fatalities_123",
-      "summary": "HISA's latest safety report shows a year-over-year decline in racing fatalities."
-    },
-    {
-      "date": "2026-12-01",
-      "title": "First Look: Remsen and Cigar Mile headline 8-stakes Belmont weekend",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/First_Look_remsen_demoiselle_cigar_mile_highlight_belmont_weekend_123",
-      "summary": "HRN previews an eight-stakes weekend at Belmont at the Big A, led by the Grade 2 Remsen and Grade 2 Demoiselle (Kentucky Derby and Oaks points races) and the Grade 1 Cigar Mile for older horses."
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Monday works: Grade 1 winner Lush Lips leads 10",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Monday_works_Grade_1_winner_Lush_Lips_leads_10_123",
-      "summary": "HRN's Monday worktab roundup lists 10 notable published workouts, headed by Grade 1 winner Lush Lips."
     }
   ]
 }
