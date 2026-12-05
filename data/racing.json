@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "stable": "Ray Bryner Racing Stable",
   "horses": [
     {
@@ -88,39 +88,39 @@
   ],
   "news": [
     {
+      "date": "2026-12-04",
+      "title": "Star sprinter Ka Ying Rising treated for colic Friday",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Star_sprinter_Ka_Ying_Rising_is_treated_for_colic_Friday_123",
+      "summary": "Champion Hong Kong sprinter Ka Ying Rising was treated for colic on Friday."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Forged Steel returns to Florida ahead of Pegasus World Cup prep",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Forged_Steel_returns_to_Florida_ahead_of_Pegasus_World_Cup_prep_123",
+      "summary": "Forged Steel is back in Florida as his connections point toward a Pegasus World Cup prep."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "European and Mideast road to the Kentucky Derby expands to 11 races",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/European_Mideast_road_to_the_Kentucky_Derby_expands_to_11_races_123",
+      "summary": "The European-Mideast qualifying series for the 2027 Kentucky Derby expands to 11 races."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Grade 1s unchanged for 2027; Tampa Bay Derby is upgraded",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Grade_1s_are_unchanged_for_2027_Tampa_Bay_Derby_is_upgraded_123",
+      "summary": "The American graded stakes committee left Grade 1 races unchanged for 2027 and upgraded the Tampa Bay Derby."
+    },
+    {
       "date": "2026-12-03",
       "title": "Cigar Mile 2026: Odds, analysis for Belmont's Saturday feature",
       "source": "Horse Racing Nation",
       "url": "https://www.horseracingnation.com/news/Cigar_Mile_2026_Odds_analysis_for_Belmont_Park_s_Saturday_feature_123",
       "summary": "HRN posted odds and analysis for Saturday's Grade 1 Cigar Mile, the feature of Belmont at the Big A's eight-stakes weekend."
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Casse confirms Nitrogen is pointed to the Pegasus World Cup",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Casse_confirms_that_Nitrogen_is_pointed_to_Pegasus_World_Cup_123",
-      "summary": "Trainer Mark Casse confirmed Nitrogen is being pointed to the Jan. 24 Pegasus World Cup at Gulfstream Park."
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Churchill announcer Travis Stone goes viral for call of Mister Mmmmm",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Churchill_announcer_Stone_goes_viral_for_call_of_Mister_Mmmmm_123",
-      "summary": "Churchill Downs track announcer Travis Stone's race call of a horse named Mister Mmmmm went viral."
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Santa Anita announces 81 stakes across winter and spring meets",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Santa_Anita_announces_81_stakes_across_winter_spring_meets_123",
-      "summary": "Santa Anita unveiled an 81-race stakes program across its winter and spring meets."
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Kentucky Derby 2027 futures: Showa debuts after Kentucky Jockey Club win",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Kentucky_Derby_2027_futures_Showa_debuts_after_Kentucky_Jockey_Club_win_123",
-      "summary": "Kentucky Jockey Club (G2) winner Showa headlines the latest Kentucky Derby 2027 futures look on the Road to the Derby."
     }
   ]
 }
