@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "stable": "Ray Bryner Racing Stable",
   "horses": [
     {
@@ -88,6 +88,27 @@
   ],
   "news": [
     {
+      "date": "2026-12-05",
+      "title": "Belmont Disco Time draws clear to win the Grade 1 Cigar Mile",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Belmont_Disco_Time_draws_clear_to_win_Cigar_Mile_123",
+      "summary": "Belmont Disco Time drew clear to win Saturday's Grade 1 Cigar Mile, the feature of Belmont at the Big A's eight-stakes weekend."
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Scramjet outduels Okarito to win the Grade 2 Remsen",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Scramjet_outduels_Okarito_and_holds_off_the_Remsen_field_123",
+      "summary": "Scramjet outdueled Okarito and held off the field to win the Grade 2 Remsen, a Kentucky Derby points race, at Belmont at the Big A."
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Flightress romps in the Grade 2 Demoiselle at Belmont",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Flightress_draws_off_to_romp_in_Demoiselle_at_Belmont_123",
+      "summary": "Flightress drew off to romp in the Grade 2 Demoiselle, a Kentucky Oaks points race, on the Belmont at the Big A stakes card."
+    },
+    {
       "date": "2026-12-04",
       "title": "Star sprinter Ka Ying Rising treated for colic Friday",
       "source": "Horse Racing Nation",
@@ -100,27 +121,6 @@
       "source": "Horse Racing Nation",
       "url": "https://www.horseracingnation.com/news/Forged_Steel_returns_to_Florida_ahead_of_Pegasus_World_Cup_prep_123",
       "summary": "Forged Steel is back in Florida as his connections point toward a Pegasus World Cup prep."
-    },
-    {
-      "date": "2026-12-04",
-      "title": "European and Mideast road to the Kentucky Derby expands to 11 races",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/European_Mideast_road_to_the_Kentucky_Derby_expands_to_11_races_123",
-      "summary": "The European-Mideast qualifying series for the 2027 Kentucky Derby expands to 11 races."
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Grade 1s unchanged for 2027; Tampa Bay Derby is upgraded",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Grade_1s_are_unchanged_for_2027_Tampa_Bay_Derby_is_upgraded_123",
-      "summary": "The American graded stakes committee left Grade 1 races unchanged for 2027 and upgraded the Tampa Bay Derby."
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Cigar Mile 2026: Odds, analysis for Belmont's Saturday feature",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Cigar_Mile_2026_Odds_analysis_for_Belmont_Park_s_Saturday_feature_123",
-      "summary": "HRN posted odds and analysis for Saturday's Grade 1 Cigar Mile, the feature of Belmont at the Big A's eight-stakes weekend."
     }
   ]
 }
