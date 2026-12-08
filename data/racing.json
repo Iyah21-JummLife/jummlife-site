@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "stable": "Ray Bryner Racing Stable",
   "horses": [
     {
@@ -88,39 +88,39 @@
   ],
   "news": [
     {
+      "date": "2026-12-07",
+      "title": "'All is good' with Ka Ying Rising after colic scare",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/All_is_good_with_Ka_Ying_Rising_after_colic_scare_123",
+      "summary": "Champion Hong Kong sprinter Ka Ying Rising is reported fine after being treated for colic on Friday."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Kentucky Derby 2027: the leaderboard after 8 U.S. races",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Kentucky_Derby_2027_Here_s_the_leaderboard_after_8_U_S_races_123",
+      "summary": "HRN updated its Road to the Kentucky Derby 2027 points leaderboard following the first eight U.S. qualifying races."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Viral sensation Mister Mmmmm is for sale for $75,000; set to run Saturday at Oaklawn",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Viral_sensation_Mister_Mmmmm_is_for_sale_for_75_000_123",
+      "summary": "The Travis Stone call-of-the-year horse Mister Mmmmm is listed for $75,000 and is pointed to a start Saturday at Oaklawn Park."
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Tiz Lady Luck shocks at 18-1 to snap Baffert's Starlet dominance",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Tiz_Lady_Luck_shocks_at_18_1_to_snap_Baffert_s_Starlet_dominance_123",
+      "summary": "Tiz Lady Luck upset the Grade 2 Starlet Stakes at 18-1 at Los Alamitos."
+    },
+    {
       "date": "2026-12-05",
       "title": "Belmont Disco Time draws clear to win the Grade 1 Cigar Mile",
       "source": "Horse Racing Nation",
       "url": "https://www.horseracingnation.com/news/Belmont_Disco_Time_draws_clear_to_win_Cigar_Mile_123",
       "summary": "Belmont Disco Time drew clear to win Saturday's Grade 1 Cigar Mile, the feature of Belmont at the Big A's eight-stakes weekend."
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Scramjet outduels Okarito to win the Grade 2 Remsen",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Scramjet_outduels_Okarito_and_holds_off_the_Remsen_field_123",
-      "summary": "Scramjet outdueled Okarito and held off the field to win the Grade 2 Remsen, a Kentucky Derby points race, at Belmont at the Big A."
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Flightress romps in the Grade 2 Demoiselle at Belmont",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Flightress_draws_off_to_romp_in_Demoiselle_at_Belmont_123",
-      "summary": "Flightress drew off to romp in the Grade 2 Demoiselle, a Kentucky Oaks points race, on the Belmont at the Big A stakes card."
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Star sprinter Ka Ying Rising treated for colic Friday",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Star_sprinter_Ka_Ying_Rising_is_treated_for_colic_Friday_123",
-      "summary": "Champion Hong Kong sprinter Ka Ying Rising was treated for colic on Friday."
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Forged Steel returns to Florida ahead of Pegasus World Cup prep",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Forged_Steel_returns_to_Florida_ahead_of_Pegasus_World_Cup_prep_123",
-      "summary": "Forged Steel is back in Florida as his connections point toward a Pegasus World Cup prep."
     }
   ]
 }
