@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "stable": "Ray Bryner Racing Stable",
   "horses": [
     {
@@ -88,6 +88,27 @@
   ],
   "news": [
     {
+      "date": "2026-12-08",
+      "title": "Ky. Derby futures: Scramjet joins board after Remsen",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Kentucky_Derby_2027_Futures_Scramjet_joins_after_Remsen_123",
+      "summary": "Scramjet was added to Horse Racing Nation's Kentucky Derby 2027 futures board after his Grade 2 Remsen win at Belmont at the Big A."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Report: Rich Strike will stand at a Kentucky farm in 2027",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Report_Rich_Strike_will_stand_at_a_Kentucky_farm_in_2027_123",
+      "summary": "The 2022 Kentucky Derby winner Rich Strike is reported set to stand at stud at a Kentucky farm in 2027."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Early nominating period for Ky. Oaks, Derby closes Thursday",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Early_nominating_period_for_Kentucky_Oaks_Derby_closes_Thursday_123",
+      "summary": "The early nominating period for the 2027 Kentucky Oaks and Kentucky Derby closes Thursday."
+    },
+    {
       "date": "2026-12-07",
       "title": "'All is good' with Ka Ying Rising after colic scare",
       "source": "Horse Racing Nation",
@@ -100,27 +121,6 @@
       "source": "Horse Racing Nation",
       "url": "https://www.horseracingnation.com/news/Kentucky_Derby_2027_Here_s_the_leaderboard_after_8_U_S_races_123",
       "summary": "HRN updated its Road to the Kentucky Derby 2027 points leaderboard following the first eight U.S. qualifying races."
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Viral sensation Mister Mmmmm is for sale for $75,000; set to run Saturday at Oaklawn",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Viral_sensation_Mister_Mmmmm_is_for_sale_for_75_000_123",
-      "summary": "The Travis Stone call-of-the-year horse Mister Mmmmm is listed for $75,000 and is pointed to a start Saturday at Oaklawn Park."
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Tiz Lady Luck shocks at 18-1 to snap Baffert's Starlet dominance",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Tiz_Lady_Luck_shocks_at_18_1_to_snap_Baffert_s_Starlet_dominance_123",
-      "summary": "Tiz Lady Luck upset the Grade 2 Starlet Stakes at 18-1 at Los Alamitos."
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Belmont Disco Time draws clear to win the Grade 1 Cigar Mile",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Belmont_Disco_Time_draws_clear_to_win_Cigar_Mile_123",
-      "summary": "Belmont Disco Time drew clear to win Saturday's Grade 1 Cigar Mile, the feature of Belmont at the Big A's eight-stakes weekend."
     }
   ]
 }
