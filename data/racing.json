@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "stable": "Ray Bryner Racing Stable",
   "horses": [
     {
@@ -88,39 +88,39 @@
   ],
   "news": [
     {
+      "date": "2026-12-09",
+      "title": "Full-time synthetic era begins Thursday at Belmont Park",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Full_time_synthetic_era_begins_Thursday_at_Belmont_Park_123",
+      "summary": "Belmont Park starts its first full-time synthetic-surface era, with the main track converted to synthetic beginning Thursday."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Saratoga's 2027 meet will open July 9, feature 41 race days",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Saratoga_s_2027_meet_will_open_July_9_feature_41_race_days_123",
+      "summary": "NYRA set Saratoga's 2027 meet to open July 9 and run 41 race days."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Scratched from Kentucky Derby, Great White returns to Turfway",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Great_White_returns_this_week_to_the_only_track_where_he_s_won_123",
+      "summary": "Great White returns to Turfway Park, the only track where he has won, after being scratched from last year's Kentucky Derby."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Walmsley steps down as Arkansas HBPA president",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Walmsley_steps_down_as_Arkansas_HBPA_president_123",
+      "summary": "Arkansas HBPA president Walmsley stepped down, a change at the horsemen's group tied to Oaklawn Park."
+    },
+    {
       "date": "2026-12-08",
       "title": "Ky. Derby futures: Scramjet joins board after Remsen",
       "source": "Horse Racing Nation",
       "url": "https://www.horseracingnation.com/news/Kentucky_Derby_2027_Futures_Scramjet_joins_after_Remsen_123",
       "summary": "Scramjet was added to Horse Racing Nation's Kentucky Derby 2027 futures board after his Grade 2 Remsen win at Belmont at the Big A."
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Report: Rich Strike will stand at a Kentucky farm in 2027",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Report_Rich_Strike_will_stand_at_a_Kentucky_farm_in_2027_123",
-      "summary": "The 2022 Kentucky Derby winner Rich Strike is reported set to stand at stud at a Kentucky farm in 2027."
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Early nominating period for Ky. Oaks, Derby closes Thursday",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Early_nominating_period_for_Kentucky_Oaks_Derby_closes_Thursday_123",
-      "summary": "The early nominating period for the 2027 Kentucky Oaks and Kentucky Derby closes Thursday."
-    },
-    {
-      "date": "2026-12-07",
-      "title": "'All is good' with Ka Ying Rising after colic scare",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/All_is_good_with_Ka_Ying_Rising_after_colic_scare_123",
-      "summary": "Champion Hong Kong sprinter Ka Ying Rising is reported fine after being treated for colic on Friday."
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Kentucky Derby 2027: the leaderboard after 8 U.S. races",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Kentucky_Derby_2027_Here_s_the_leaderboard_after_8_U_S_races_123",
-      "summary": "HRN updated its Road to the Kentucky Derby 2027 points leaderboard following the first eight U.S. qualifying races."
     }
   ]
 }
