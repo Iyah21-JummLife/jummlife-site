@@ -1,7 +1,8 @@
 # Jumm Life Media — public site
 
-The public website for Jumm Life Media, LLC: a landing page and a racing page.
+The public website for Jumm Life Media, LLC: a landing page only.
 
-Published with GitHub Pages. The racing data in `data/racing.json` is generated from
-the team's private trackers by `scripts/build-public-racing.py` in the `jumm-brain`
-repo, which copies only public facts (no partnership money). Edit there, not here.
+Published with GitHub Pages. Source of truth is `site/` in the `jumm-brain` repo; edit there, then copy here.
+
+The racing page was removed on 2026-12-11: French Family Racing Stables is Caitlin's separate
+company and gets its own site (staged in `jumm-brain/ffrs-site`), with no Jumm Life tie.
