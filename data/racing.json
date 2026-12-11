@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "stable": "Ray Bryner Racing Stable",
   "horses": [
     {
@@ -88,39 +88,39 @@
   ],
   "news": [
     {
+      "date": "2026-12-11",
+      "title": "Flightress arrives in Florida for Gulfstream road to Kentucky Oaks",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Flightress_arrives_in_Florida_for_Gulfstream_road_to_Kentucky_Oaks_123",
+      "summary": "Kentucky Oaks prospect Flightress has shipped to Florida to point toward Gulfstream Park's road to the 2027 Kentucky Oaks."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Baffert seeks 10th Los Alamitos Futurity win with Kivo",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Baffert_seeks_10th_Los_Alamitos_Futurity_win_with_Kivo_123",
+      "summary": "Bob Baffert goes for a 10th Los Alamitos Futurity (G2, 2-year-olds) with Kivo."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Praying sells for $1,550,000 at Fasig-Tipton December digital sale",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Praying_sells_for_1_550_000_at_Fasig_Tipton_December_digital_sale_123",
+      "summary": "Praying topped the Fasig-Tipton December digital sale at $1,550,000."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Turfway: Chunk of Gold is back at home for Prairie Bayou",
+      "source": "Horse Racing Nation",
+      "url": "https://www.horseracingnation.com/news/Turfway_Chunk_of_Gold_is_back_at_home_for_Prairie_Bayou_123",
+      "summary": "Chunk of Gold returns to Turfway Park, pointed to the Prairie Bayou Stakes."
+    },
+    {
       "date": "2026-12-09",
       "title": "Full-time synthetic era begins Thursday at Belmont Park",
       "source": "Horse Racing Nation",
       "url": "https://www.horseracingnation.com/news/Full_time_synthetic_era_begins_Thursday_at_Belmont_Park_123",
       "summary": "Belmont Park starts its first full-time synthetic-surface era, with the main track converted to synthetic beginning Thursday."
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Saratoga's 2027 meet will open July 9, feature 41 race days",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Saratoga_s_2027_meet_will_open_July_9_feature_41_race_days_123",
-      "summary": "NYRA set Saratoga's 2027 meet to open July 9 and run 41 race days."
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Scratched from Kentucky Derby, Great White returns to Turfway",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Great_White_returns_this_week_to_the_only_track_where_he_s_won_123",
-      "summary": "Great White returns to Turfway Park, the only track where he has won, after being scratched from last year's Kentucky Derby."
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Walmsley steps down as Arkansas HBPA president",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Walmsley_steps_down_as_Arkansas_HBPA_president_123",
-      "summary": "Arkansas HBPA president Walmsley stepped down, a change at the horsemen's group tied to Oaklawn Park."
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Ky. Derby futures: Scramjet joins board after Remsen",
-      "source": "Horse Racing Nation",
-      "url": "https://www.horseracingnation.com/news/Kentucky_Derby_2027_Futures_Scramjet_joins_after_Remsen_123",
-      "summary": "Scramjet was added to Horse Racing Nation's Kentucky Derby 2027 futures board after his Grade 2 Remsen win at Belmont at the Big A."
     }
   ]
 }
